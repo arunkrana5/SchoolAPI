@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Practice\\ThriveraAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\common\\commoncls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\common\\commoncls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|d:\\practice\\thriveraapi\\thriveraapi\\interface\\iauthhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBD5925-0211-4060-A148-8D2CF2A5CEC2}|ThriveraAPI\\ThriveraAPI.csproj|solutionrelative:thriveraapi\\interface\\iauthhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Models\\Menu.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Models\\Menu.cs",
+              "RelativeToolTip": "ThriveraAPI\\Models\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T06:24:29.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Controllers\\MenuController.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "ThriveraAPI\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T06:21:33.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Program.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Program.cs",
+              "RelativeToolTip": "ThriveraAPI\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T05:21:08.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ThriveraAPI\\appsettings.json",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\appsettings.json",
+              "RelativeToolTip": "ThriveraAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-06T05:16:02.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommonCls.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Common\\CommonCls.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Common\\CommonCls.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Common\\CommonCls.cs",
+              "RelativeToolTip": "ThriveraAPI\\Common\\CommonCls.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T05:10:58.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Service\\AuthService.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Service\\AuthService.cs",
+              "RelativeToolTip": "ThriveraAPI\\Service\\AuthService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T04:56:12.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthHelper.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Interface\\IAuthHelper.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Interface\\IAuthHelper.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Interface\\IAuthHelper.cs",
+              "RelativeToolTip": "ThriveraAPI\\Interface\\IAuthHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T04:54:52.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Models\\User.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Models\\User.cs",
+              "RelativeToolTip": "ThriveraAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wBMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:11:24.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ThriveraAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Practice\\ThriveraAPI\\ThriveraAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ThriveraAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:09:42.852Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
